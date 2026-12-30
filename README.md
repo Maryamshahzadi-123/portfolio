@@ -28,6 +28,13 @@ Add these to `public/`; a drawn robot shows until the photo exists:
 
 ## Contact form
 
-With `formEndpoint` empty in `src/data/profile.js`, "Send message" opens the
-visitor's email app. Put a form service URL there to send from the page, then
-test it before publishing.
+Messages are emailed through [FormSubmit](https://formsubmit.co) to the address
+in `formEndpoint` (`src/data/profile.js`). One-time activation:
+
+1. Open the published site and send a test message.
+2. FormSubmit emails an activation link to that address. Click it.
+3. Send a second test message and check that it arrives (look in spam too).
+
+To copy a second person, add `data.set('_cc', 'name@example.com')` in
+`src/components/ui/ContactForm.jsx`. With `formEndpoint` empty, the form opens
+the visitor's email app instead.

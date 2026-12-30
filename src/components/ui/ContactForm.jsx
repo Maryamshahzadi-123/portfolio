@@ -19,15 +19,21 @@ export default function ContactForm() {
       return
     }
 
+    const data = new FormData(form)
+    data.set('_subject', `Portfolio message: ${subject}`)
+    data.set('_template', 'table')
+
     setSending(true)
     setStatus('')
     try {
       const response = await fetch(profile.formEndpoint, {
         method: 'POST',
         headers: { Accept: 'application/json' },
-        body: new FormData(form),
+        body: data,
       })
-      if (!response.ok) throw new Error(response.statusText)
+      // The service can answer 200 and still report failure in the body.
+      const result = await response.json().catch(() => ({}))
+      if (!response.ok || String(result.success) === 'false') throw new Error(result.message)
       form.reset()
       setStatus('Thank you. Your message has been sent.')
     } catch {
@@ -39,6 +45,8 @@ export default function ContactForm() {
 
   return (
     <form className="contact-form" onSubmit={submit}>
+      {/* Hidden from people; bots that fill it are ignored by the service. */}
+      <input className="honeypot" name="_honey" tabIndex="-1" autoComplete="off" aria-hidden="true" />
       <div className="field-row">
         <label>Name<input name="name" autoComplete="name" placeholder="Your name" required /></label>
         <label>Email<input name="email" type="email" autoComplete="email" placeholder="you@example.com" required /></label>

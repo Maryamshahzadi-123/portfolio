@@ -9,8 +9,9 @@ export const profile = {
   intro: 'I focus on Artificial Intelligence and backend development with Python and FastAPI.',
   typing: ['RAG applications', 'intelligent agent tools', 'FastAPI backends', 'computer vision'],
   photo: '/maryam.jpg', // add this file to /public
-  // Optional: a form service URL (e.g. from Formspree) to send messages from the page.
-  formEndpoint: '',
+  // Contact form messages are delivered by FormSubmit to the address in this URL.
+  // It must be activated once from that inbox (see README).
+  formEndpoint: 'https://formsubmit.co/ajax/maryamdilshad268@gmail.com',
   email: 'maryamdilshad268@gmail.com',
   phone: '+92 325 5255721',
   linkedin: 'https://www.linkedin.com/in/maryam-shahzadi268/',
@@ -25,7 +26,7 @@ export const about = [
 ]
 
 export const facts = [
-  { label: 'Latest role', value: 'Artificial Intelligence Engineer, Preesoft' },
+  { label: 'Latest role', value: 'AI/ML Engineer, Preesoft' },
   { label: 'Location', value: 'Lahore, Pakistan' },
   { label: 'Degree', value: 'BS Computer Science' },
   { label: 'Languages', value: 'Urdu, English' },
@@ -40,7 +41,7 @@ export const services = [
 
 export const experience = [
   {
-    title: 'Artificial Intelligence Engineer',
+    title: 'AI/ML Engineer',
     company: 'Preesoft',
     period: 'May 2026 – Oct 2026',
     logo: '/preesoft-logo.svg',
