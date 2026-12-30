@@ -4,10 +4,10 @@
 export const profile = {
   name: 'Maryam Shahzadi',
   role: 'Software Engineer',
-  focus: 'AI & Backend · Python and FastAPI',
+  focus: 'Artificial Intelligence & Backend · Python and FastAPI',
   location: 'Lahore, Pakistan',
-  intro: 'I focus on AI and backend development with Python and FastAPI.',
-  typing: ['RAG applications', 'AI agent tools', 'FastAPI backends', 'computer vision'],
+  intro: 'I focus on Artificial Intelligence and backend development with Python and FastAPI.',
+  typing: ['RAG applications', 'intelligent agent tools', 'FastAPI backends', 'computer vision'],
   photo: '/maryam.jpg', // add this file to /public
   // Optional: a form service URL (e.g. from Formspree) to send messages from the page.
   formEndpoint: '',
@@ -19,13 +19,13 @@ export const profile = {
 }
 
 export const about = [
-  'I am a Software Engineer focused on AI and backend development with Python and FastAPI. I have built RAG applications with LangChain and FAISS, and AI agent tools connecting an LLM chat assistant to the Talent Tree HR platform APIs.',
+  'I am a Software Engineer focused on Artificial Intelligence and backend development with Python and FastAPI. I have built RAG applications with LangChain and FAISS, and Artificial Intelligence agent tools connecting an LLM chat assistant to the Talent Tree HR platform APIs.',
   'I have experience with OpenAI, Gemini and Groq integrations, n8n automation, MongoDB and clean, layered architecture.',
   'For my final year project, I built a YOLOv11-based hand fracture detection system.',
 ]
 
 export const facts = [
-  { label: 'Latest role', value: 'AI Engineer, Preesoft' },
+  { label: 'Latest role', value: 'Artificial Intelligence Engineer, Preesoft' },
   { label: 'Location', value: 'Lahore, Pakistan' },
   { label: 'Degree', value: 'BS Computer Science' },
   { label: 'Languages', value: 'Urdu, English' },
@@ -33,25 +33,25 @@ export const facts = [
 
 export const services = [
   { title: 'RAG applications', icon: 'Vector databases', text: 'Question-answering chatbots built with LangChain, embeddings and FAISS vector search.' },
-  { title: 'AI agents', icon: 'Tool integration', text: 'Agent tools that connect an LLM chat assistant to platform APIs.' },
+  { title: 'Artificial Intelligence agents', icon: 'Tool integration', text: 'Agent tools that connect an LLM chat assistant to platform APIs.' },
   { title: 'Backend APIs', icon: 'Layered architecture', text: 'Async Python and FastAPI services with MongoDB, organised in clean layers.' },
   { title: 'Computer vision', icon: 'YOLOv11', text: 'Object detection models with YOLOv11 and OpenCV.' },
 ]
 
 export const experience = [
   {
-    title: 'AI Engineer',
+    title: 'Artificial Intelligence Engineer',
     company: 'Preesoft',
     period: 'May 2026 – Oct 2026',
     logo: '/preesoft-logo.svg',
     tools: ['OpenAI', 'Gemini', 'Groq', 'n8n'],
     points: [
-      "Developed AI assistant features for Talent Tree, Preesoft's HR and workforce management platform",
-      'Integrated LLM APIs (OpenAI, Gemini, Groq) and n8n workflows for real-time AI solutions',
+      "Developed Artificial Intelligence assistant features for Talent Tree, Preesoft's HR and workforce management platform",
+      'Integrated LLM APIs (OpenAI, Gemini, Groq) and n8n workflows for real-time Artificial Intelligence solutions',
     ],
   },
   {
-    title: 'AI Engineer (Intern)',
+    title: 'Artificial Intelligence Engineer (Intern)',
     company: 'Preesoft',
     period: 'Feb 2026 – Apr 2026',
     logo: '/preesoft-logo.svg',
@@ -68,8 +68,8 @@ export const work = [
     title: 'Talent Tree: HRM System with AI Assistant',
     icon: 'Tool integration',
     points: [
-      'Contributed to the AI assistant of Talent Tree, an HR and workforce management platform',
-      "Implemented AI agent tools connecting the LLM chat assistant to the platform's HR APIs",
+      'Contributed to the Artificial Intelligence assistant of Talent Tree, an HR and workforce management platform',
+      "Implemented Artificial Intelligence agent tools connecting the LLM chat assistant to the platform's HR APIs",
       'Built tool functions such as role and permission management and tested them on the staging backend',
     ],
     flow: ['Chat message', 'LLM assistant', 'Agent tool', 'HR API'],
@@ -117,7 +117,7 @@ export const moreWork = [
 export const skills = [
   { group: 'Languages', items: ['Python', 'C/C++', 'SQL', 'HTML', 'CSS'] },
   {
-    group: 'AI & Machine Learning',
+    group: 'Artificial Intelligence & Machine Learning',
     items: ['OpenAI', 'Gemini', 'Groq', 'LangChain', 'Embeddings'],
     also: ['LLM APIs', 'RAG', 'Prompt Engineering', 'LLM Tool Calling', 'Agentic AI', 'MCP', 'Chatbot Development'],
   },

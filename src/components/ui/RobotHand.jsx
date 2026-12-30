@@ -30,7 +30,7 @@ function Joint({ x, y, r }) {
 export default function RobotHand() {
   return (
     <svg className="robot-art hand-art" viewBox="0 0 420 500" role="img"
-      aria-label="A robotic hand holding a glass card that reads AI and Backend">
+      aria-label="A robotic hand holding a glass card that reads Artificial Intelligence and Backend">
       <defs>
         <linearGradient id="metal" gradientUnits="userSpaceOnUse" x1="60" y1="200" x2="380" y2="470">
           <stop offset="0" stopColor="#eef0f5" />
@@ -50,7 +50,8 @@ export default function RobotHand() {
       </defs>
 
       <rect x="72" y="20" width="276" height="300" rx="24" fill="url(#glass)" stroke="url(#edge)" strokeWidth="1.5" />
-      <text className="card-title" x="210" y="66">AI &amp; Backend</text>
+      <text className="card-title" x="210" y="56">Artificial Intelligence</text>
+      <text className="card-title" x="210" y="84">&amp; Backend</text>
       {WORDS.map((word) => <text key={word.text} className="card-word" x={word.x} y={word.y}>{word.text}</text>)}
 
       {/* forearm and wrist */}

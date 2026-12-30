@@ -2,6 +2,7 @@ import { about, profile } from '../../data/profile.js'
 import Picture from '../ui/Picture.jsx'
 import { LaptopRobot } from '../ui/RobotArt.jsx'
 import Section from '../ui/Section.jsx'
+import Education from './Education.jsx'
 
 export default function About() {
   return (
@@ -13,6 +14,7 @@ export default function About() {
           {about.map((text) => <p key={text} className="paragraph">{text}</p>)}
         </div>
       </div>
+      <Education />
     </Section>
   )
 }

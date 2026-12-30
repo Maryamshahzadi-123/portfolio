@@ -1,7 +1,7 @@
 import { siGithub } from 'simple-icons'
 import { profile } from '../../data/profile.js'
 
-export default function ContactLinks() {
+export default function ContactLinks({ download = true }) {
   return (
     <div className="buttons">
       <a className="button" href={`mailto:${profile.email}`}>
@@ -18,12 +18,14 @@ export default function ContactLinks() {
         <svg className="button-icon" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d={siGithub.path} /></svg>
         GitHub
       </a>
-      <a className="button button-download" href={profile.resume} download="Maryam_Shahzadi_CV.pdf">
-        <svg className="button-icon icon-mail" viewBox="0 0 24 24" aria-hidden="true">
-          <path d="M12 3v12M7 10l5 5 5-5M4 20h16" />
-        </svg>
-        Download CV
-      </a>
+      {download && (
+        <a className="button button-download" href={profile.resume} download="Maryam_Shahzadi_CV.pdf">
+          <svg className="button-icon icon-mail" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 3v12M7 10l5 5 5-5M4 20h16" />
+          </svg>
+          Download CV
+        </a>
+      )}
     </div>
   )
 }

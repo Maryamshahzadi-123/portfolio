@@ -8,7 +8,6 @@ import About from './components/sections/About.jsx'
 import Experience from './components/sections/Experience.jsx'
 import Work from './components/sections/Work.jsx'
 import Skills from './components/sections/Skills.jsx'
-import Education from './components/sections/Education.jsx'
 import Contact from './components/sections/Contact.jsx'
 
 export default function App() {
@@ -20,11 +19,10 @@ export default function App() {
       <main>
         <Hero />
         <Services />
-        <About />
         <Experience />
         <Work />
         <Skills />
-        <Education />
+        <About />
         <Contact />
       </main>
       <Footer />

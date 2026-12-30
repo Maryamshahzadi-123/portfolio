@@ -1,5 +1,4 @@
 import { education, certifications, languages } from '../../data/profile.js'
-import Section from '../ui/Section.jsx'
 
 function CardIcon({ path }) {
   return (
@@ -16,7 +15,8 @@ const GLOBE = 'M12 3a9 9 0 1 0 .01 0M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0
 
 export default function Education() {
   return (
-    <Section id="education" title="Education">
+    <div className="education">
+      <h3 className="cert-heading">Education</h3>
       <div className="edu-grid">
         {education.map((item) => (
           <article key={item.title} className="edu-card">
@@ -47,6 +47,6 @@ export default function Education() {
           </li>
         ))}
       </ul>
-    </Section>
+    </div>
   )
 }

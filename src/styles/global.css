@@ -117,7 +117,7 @@ dd { font-weight: 600; }
 .section h2 { text-align: center; text-transform: uppercase; letter-spacing: 0.55em; padding-left: 0.55em; font: 500 1.6rem system-ui, -apple-system, 'Segoe UI', sans-serif; color: #6b7280; }
 .subtitle { margin-top: 0.75rem; text-align: center; text-transform: uppercase; letter-spacing: 0.22em; font-size: 0.8rem; color: #6b7280; }
 .section-body { margin-top: 3rem; }
-#education .section-body { max-width: 960px; margin-inline: auto; }
+.education { max-width: 960px; margin: 3.5rem auto 0; }
 #contact .section-body { text-align: center; }
 #contact .paragraph { margin-inline: auto; }
 #contact .buttons { justify-content: center; }
@@ -233,12 +233,12 @@ h1, h2, h3 { letter-spacing: -0.01em; }
 
 .hero-robot { animation: rise 0.9s ease-out 1.4s backwards; }
 .hand-art { max-width: 440px; margin-inline: auto; filter: drop-shadow(0 0 40px #8b2cf555); text-anchor: middle; }
-.card-title { fill: #fff; font: 600 28px system-ui, -apple-system, sans-serif; }
+.card-title { fill: #fff; font: 600 23px system-ui, -apple-system, sans-serif; }
 .card-word { fill: #d8d4e4; font: 15px system-ui, -apple-system, sans-serif; animation: word 5s ease-in-out infinite; }
-.card-word:nth-of-type(3) { animation-delay: 1s; }
-.card-word:nth-of-type(4) { animation-delay: 2s; }
-.card-word:nth-of-type(5) { animation-delay: 3s; }
-.card-word:nth-of-type(6) { animation-delay: 4s; }
+.card-word:nth-of-type(4) { animation-delay: 1s; }
+.card-word:nth-of-type(5) { animation-delay: 2s; }
+.card-word:nth-of-type(6) { animation-delay: 3s; }
+.card-word:nth-of-type(7) { animation-delay: 4s; }
 .contact-robot { width: min(260px, 70%); margin: 0 auto 2rem; }
 
 .loader { background: var(--bg); }
@@ -264,7 +264,7 @@ h1, h2, h3 { letter-spacing: -0.01em; }
 .hero { padding-top: clamp(7rem, 11vw, 8.5rem); }
 html { scroll-padding-top: 5.5rem; }
 
-@media (max-width: 860px) {
+@media (max-width: 1000px) {
   .navbar nav { border-radius: 26px; }
   .menu-button { display: grid; gap: 6px; place-content: center; width: 40px; height: 40px; border: 1px solid #ffffff24; border-radius: 50%; background: #ffffff0f; cursor: pointer; }
   .menu-button span { width: 16px; height: 2px; background: #fff; transition: transform 0.25s; }
@@ -285,7 +285,6 @@ body { background: #07060d; }
 #experience { --a: #db277755; --b: #7c3aed59; }
 #work { --a: #0891b252; --b: #9333ea5c; --ax: 90%; --bx: 8%; }
 #skills { --a: #c026d35c; --b: #f9731647; --ax: 25%; --bx: 75%; }
-#education { --a: #4f46e55c; --b: #db277747; --ax: 85%; --bx: 12%; }
 #contact { --a: #9333ea6b; --b: #f973164d; --ax: 35%; --bx: 65%; }
 main, .section { overflow-x: clip; }
 
@@ -416,3 +415,11 @@ li:hover > .tooltip, li:focus-visible > .tooltip { opacity: 1; transform: transl
 
 .hero .title { font-size: 0.82em; white-space: nowrap; }
 @media (max-width: 500px) { .hero .title { font-size: 0.72em; } }
+
+/* Download CV in the menu */
+.navbar ul a { white-space: nowrap; }
+.navbar ul .nav-cv { display: flex; align-items: center; justify-content: center; gap: 0.45rem; margin-left: 0.5rem; color: #fff; border-color: #c77dff99; background: #a855f71a; font-weight: 600; }
+.navbar ul .nav-cv:hover { background: #a855f733; box-shadow: 0 0 20px -6px #c026d3; }
+.nav-cv svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; animation: bob 2s ease-in-out infinite; }
+@media (max-width: 1100px) { .navbar ul a { padding-inline: 0.65rem; } }
+@media (max-width: 1000px) { .navbar ul .nav-cv { margin: 0.25rem 0 0; } }

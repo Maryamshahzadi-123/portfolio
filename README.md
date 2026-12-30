@@ -11,7 +11,7 @@ React + Vite.
     src/
       data/                content (profile.js) and navigation
       components/layout/   Navbar, Footer
-      components/sections/ Hero, Services, About, Experience, Work, Skills, Education, Contact
+      components/sections/ Hero, Services, Experience, Work, Skills, About (with Education), Contact
       components/ui/       Section, ContactLinks, ContactForm, NeuralCanvas, RobotArt, RobotHand, Loader, ScrollProgress, TechIcon, Picture
       hooks/               useReveal (scroll animation), motion (typing, decode)
       styles/              global CSS
