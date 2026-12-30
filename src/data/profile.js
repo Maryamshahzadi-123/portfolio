@@ -1,40 +1,61 @@
-// All site content lives here, taken from Maryam's LinkedIn profile export.
+// All site content lives here. Source: Maryam's CV (public/Maryam_Shahzadi_CV.pdf);
+// certifications and MCP come from her LinkedIn profile export.
 
 export const profile = {
   name: 'Maryam Shahzadi',
-  role: 'AI Engineer',
-  focus: 'RAG, LLM Agents & FastAPI · Python Developer',
-  location: 'Lahore, Punjab, Pakistan',
-  intro: 'I build LLM-powered applications and backend services with Python and FastAPI.',
+  role: 'Software Engineer',
+  focus: 'AI & Backend · Python and FastAPI',
+  location: 'Lahore, Pakistan',
+  intro: 'I focus on AI and backend development with Python and FastAPI.',
+  typing: ['RAG applications', 'AI agent tools', 'FastAPI backends', 'computer vision'],
+  photo: '/maryam.jpg', // add this file to /public
+  // Optional: a form service URL (e.g. from Formspree) to send messages from the page.
+  formEndpoint: '',
   email: 'maryamdilshad268@gmail.com',
+  phone: '+92 325 5255721',
   linkedin: 'https://www.linkedin.com/in/maryam-shahzadi268/',
+  github: 'https://github.com/Maryamshahzadi-123',
+  resume: '/Maryam_Shahzadi_CV.pdf',
 }
 
 export const about = [
-  'I am an AI Engineer building LLM-powered applications and backend services with Python and FastAPI.',
-  'At Preesoft, I have built AI assistant features for Talent Tree, an HR and workforce management platform, including agent tools that connect an LLM chat assistant to HR platform APIs.',
+  'I am a Software Engineer focused on AI and backend development with Python and FastAPI. I have built RAG applications with LangChain and FAISS, and AI agent tools connecting an LLM chat assistant to the Talent Tree HR platform APIs.',
+  'I have experience with OpenAI, Gemini and Groq integrations, n8n automation, MongoDB and clean, layered architecture.',
+  'For my final year project, I built a YOLOv11-based hand fracture detection system.',
 ]
 
 export const facts = [
-  { label: 'Current role', value: 'Associate AI Engineer, Preesoft' },
+  { label: 'Latest role', value: 'AI Engineer, Preesoft' },
   { label: 'Location', value: 'Lahore, Pakistan' },
   { label: 'Degree', value: 'BS Computer Science' },
+  { label: 'Languages', value: 'Urdu, English' },
+]
+
+export const services = [
+  { title: 'RAG applications', icon: 'Vector databases', text: 'Question-answering chatbots built with LangChain, embeddings and FAISS vector search.' },
+  { title: 'AI agents', icon: 'Tool integration', text: 'Agent tools that connect an LLM chat assistant to platform APIs.' },
+  { title: 'Backend APIs', icon: 'Layered architecture', text: 'Async Python and FastAPI services with MongoDB, organised in clean layers.' },
+  { title: 'Computer vision', icon: 'YOLOv11', text: 'Object detection models with YOLOv11 and OpenCV.' },
 ]
 
 export const experience = [
   {
-    title: 'Associate AI Engineer',
+    title: 'AI Engineer',
     company: 'Preesoft',
-    period: 'May 2026 – Present',
+    period: 'May 2026 – Oct 2026',
+    logo: '/preesoft-logo.svg',
+    tools: ['OpenAI', 'Gemini', 'Groq', 'n8n'],
     points: [
       "Developed AI assistant features for Talent Tree, Preesoft's HR and workforce management platform",
       'Integrated LLM APIs (OpenAI, Gemini, Groq) and n8n workflows for real-time AI solutions',
     ],
   },
   {
-    title: 'AI Engineer',
+    title: 'AI Engineer (Intern)',
     company: 'Preesoft',
-    period: 'February 2026 – April 2026',
+    period: 'Feb 2026 – Apr 2026',
+    logo: '/preesoft-logo.svg',
+    tools: ['Python', 'FastAPI', 'MongoDB', 'LangChain'],
     points: [
       'Developed async Python/FastAPI backend services with MongoDB using clean, layered architecture',
       'Built RAG chatbot applications using LangChain, embeddings and vector databases',
@@ -44,34 +65,80 @@ export const experience = [
 
 export const work = [
   {
-    title: 'Talent Tree AI assistant',
-    description: 'AI assistant features for an HR and workforce management platform, with agent tools that connect an LLM chat assistant to the platform APIs.',
-    tags: ['LLM agents', 'Tool integration', 'APIs'],
+    title: 'Talent Tree: HRM System with AI Assistant',
+    icon: 'Tool integration',
+    points: [
+      'Contributed to the AI assistant of Talent Tree, an HR and workforce management platform',
+      "Implemented AI agent tools connecting the LLM chat assistant to the platform's HR APIs",
+      'Built tool functions such as role and permission management and tested them on the staging backend',
+    ],
+    flow: ['Chat message', 'LLM assistant', 'Agent tool', 'HR API'],
+    tags: ['Python', 'FastAPI', 'LLM Tool Calling', 'REST APIs'],
   },
   {
-    title: 'RAG chatbot applications',
-    description: 'Chatbot applications that use retrieval-augmented generation, built with LangChain, embeddings and vector databases.',
-    tags: ['RAG', 'LangChain', 'Vector databases'],
+    title: 'Doc Query Chatbot',
+    icon: 'Vector databases',
+    points: [
+      'Built a PDF question-answering chatbot using RAG with chunking, embeddings and FAISS vector search',
+      'Developed a Streamlit interface with real-time token streaming for responses',
+    ],
+    flow: ['PDF', 'Chunks', 'FAISS search', 'Answer'],
+    tags: ['Python', 'LangChain', 'FAISS', 'Streamlit', 'RAG'],
   },
   {
-    title: 'Backend services',
-    description: 'Asynchronous Python and FastAPI services backed by MongoDB, organised in a clean, layered architecture.',
-    tags: ['Python', 'FastAPI', 'MongoDB'],
+    title: 'Nail Anchor AI API',
+    icon: 'Layered architecture',
+    points: [
+      'Built a FastAPI system that scores user stories across four narrative dimensions using LLMs',
+      'Added Gemini fallback for OpenAI via async HTTPX, Jinja2 prompt templates and structured logging',
+    ],
+    flow: ['User story', 'Prompt template', 'OpenAI / Gemini', 'Scores'],
+    tags: ['Python', 'FastAPI', 'OpenAI', 'Gemini', 'HTTPX', 'Jinja2', 'Loguru'],
+  },
+  {
+    title: 'Hand Fracture Detection (Final Year Project)',
+    icon: 'YOLOv11',
+    points: [
+      'Trained a YOLOv11 computer vision model to detect hand fractures, using OpenCV, Pillow and NumPy',
+      'Built a Streamlit web interface with custom HTML/CSS and downloadable PDF output using FPDF and Base64',
+    ],
+    flow: ['Image', 'YOLOv11', 'Detection', 'PDF output'],
+    tags: ['Python 3.11', 'YOLOv11', 'OpenCV', 'Streamlit'],
   },
 ]
 
+export const moreWork = [
+  { title: 'Early Warning System', icon: 'FastAPI', text: 'Python CLI and REST API that detects unidentified airspace objects and raises alerts.' },
+  { title: 'n8n Workflows', icon: 'n8n', text: 'NASA solar flare alerts and automated weekly sales reports (Airtable, Discord).' },
+  { title: 'Personal AI Employee (Hackathon)', icon: 'Tool integration', text: 'Autonomous agent for Gmail, LinkedIn and reports with human approvals.' },
+]
+
+// `items` are shown as icons, `also` as text labels.
 export const skills = [
-  { group: 'Retrieval-augmented generation', items: ['LangChain', 'FAISS', 'Embeddings', 'Vector databases'] },
-  { group: 'AI agents', items: ['Tool integration', 'MCP server-client systems'] },
-  { group: 'LLM APIs', items: ['OpenAI', 'Gemini', 'Groq'] },
-  { group: 'Backend', items: ['Python', 'FastAPI', 'MongoDB', 'Layered architecture'] },
-  { group: 'Automation', items: ['n8n workflows'] },
-  { group: 'Computer vision', items: ['YOLOv11'] },
+  { group: 'Languages', items: ['Python', 'C/C++', 'SQL', 'HTML', 'CSS'] },
+  {
+    group: 'AI & Machine Learning',
+    items: ['OpenAI', 'Gemini', 'Groq', 'LangChain', 'Embeddings'],
+    also: ['LLM APIs', 'RAG', 'Prompt Engineering', 'LLM Tool Calling', 'Agentic AI', 'MCP', 'Chatbot Development'],
+  },
+  { group: 'Computer Vision', items: ['YOLOv11', 'OpenCV', 'Pillow', 'NumPy'] },
+  {
+    group: 'Backend & APIs',
+    items: ['FastAPI', 'REST APIs', 'HTTPX', 'Jinja2', 'Loguru'],
+    also: ['Asynchronous Programming'],
+  },
+  { group: 'Databases', items: ['MongoDB', 'SQLite', 'PostgreSQL', 'FAISS'], also: ['PyMongo', 'SQL', 'Vector Databases'] },
+  {
+    group: 'Software Engineering',
+    items: [],
+    also: ['OOP', 'Clean Architecture', 'Layered Architecture', 'Service-Oriented Architecture', 'Dependency Injection', 'Strategy Pattern', 'Exception Handling'],
+  },
+  { group: 'Tools & Automation', items: ['n8n', 'Streamlit', 'Google Colab', 'Claude Code', 'Airtable', 'Git', 'Docker', 'Pytest', 'Anaconda', 'PyCharm'] },
 ]
 
 export const education = [
-  { title: 'BS, Computer Science', school: 'Lahore College for Women University', period: '2021 – 2025' },
-  { title: 'Certified Agentic & Robotic AI Engineering', school: 'PIAIC', period: '2024' },
+  { title: "Bachelor's in Computer Science", school: 'Lahore College for Women University (LCWU), Lahore', period: '2021 – 2025' },
+  { title: 'Certified Agentic & Robotic AI Engineering', school: 'PIAIC, Lahore', period: '2024' },
 ]
 
 export const certifications = [
@@ -80,4 +147,9 @@ export const certifications = [
   'General Agents Fundamentals, Part 1',
   'Python for Beginners',
   'AI Engineer Intern',
+]
+
+export const languages = [
+  { name: 'Urdu', level: 'Native' },
+  { name: 'English', level: 'Professional' },
 ]
