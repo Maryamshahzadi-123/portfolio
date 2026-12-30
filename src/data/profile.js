@@ -12,7 +12,6 @@ export const profile = {
   // It must be activated once from that inbox (see README).
   formEndpoint: 'https://formsubmit.co/ajax/maryamdilshad268@gmail.com',
   email: 'maryamdilshad268@gmail.com',
-  phone: '+92 325 5255721',
   linkedin: 'https://www.linkedin.com/in/maryam-shahzadi268/',
   github: 'https://github.com/Maryamshahzadi-123',
   resume: '/Maryam_Shahzadi_CV.pdf',

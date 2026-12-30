@@ -11,7 +11,7 @@ export default function Contact() {
         <div className="contact-aside">
           <div className="contact-robot"><HelloRobot /></div>
           <p className="paragraph">
-            You can also reach me at <a href={`mailto:${profile.email}`}>{profile.email}</a> or call <a href={`tel:${profile.phone.replace(/\s/g, '')}`}>{profile.phone}</a>.
+            You can also reach me at <a href={`mailto:${profile.email}`}>{profile.email}</a>.
           </p>
           <ContactLinks />
         </div>
