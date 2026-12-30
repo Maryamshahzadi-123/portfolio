@@ -12,7 +12,7 @@ React + Vite.
       data/                content (profile.js) and navigation
       components/layout/   Navbar, Footer
       components/sections/ Hero, Services, Experience, Work, Skills, About (with Education), Contact
-      components/ui/       Section, ContactLinks, ContactForm, NeuralCanvas, RobotArt, RobotHand, Loader, ScrollProgress, TechIcon, ChatBot
+      components/ui/       Section, ContactLinks, ContactForm, NeuralCanvas, RobotArt, RobotHand, Loader, BotIcon, ScrollProgress, TechIcon, ChatBot
       hooks/               useReveal (scroll animation), motion (typing, decode)
       styles/              global CSS
 
@@ -25,7 +25,7 @@ rules are in `src/data/assistant.js`. It runs in the browser, with no AI service
 
 ## Images
 
-- `favicon.png` and `apple-touch-icon.png`: face crops used for the site icon
+- `favicon.png` and `apple-touch-icon.png`: face crops used for the site icon (`avatar.jpg` is the small one in the menu)
 - `preesoft-logo.svg`: company logo on the experience cards (a redraw; replace with the official file if you have it)
 
 

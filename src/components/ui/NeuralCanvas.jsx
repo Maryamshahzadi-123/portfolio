@@ -14,6 +14,8 @@ export default function NeuralCanvas() {
     let width = 0
     let height = 0
     let frame = 0
+    let onScreen = true
+    let color = ''
 
     const nodes = Array.from({ length: NODES }, () => ({
       x: Math.random(),
@@ -23,7 +25,6 @@ export default function NeuralCanvas() {
     }))
 
     const draw = () => {
-      const color = getComputedStyle(canvas).color
       ctx.clearRect(0, 0, width, height)
       ctx.fillStyle = ctx.strokeStyle = color
 
@@ -51,11 +52,12 @@ export default function NeuralCanvas() {
         }
       })
 
-      if (!still) frame = requestAnimationFrame(draw)
+      if (!still && onScreen) frame = requestAnimationFrame(draw)
     }
 
     const resize = () => {
-      const ratio = window.devicePixelRatio || 1
+      const ratio = Math.min(window.devicePixelRatio || 1, 2)
+      color = getComputedStyle(canvas).color
       width = canvas.clientWidth
       height = canvas.clientHeight
       canvas.width = width * ratio
@@ -66,9 +68,17 @@ export default function NeuralCanvas() {
     }
 
     resize()
+    // Stop animating once the hero is scrolled out of view.
+    const observer = new IntersectionObserver(([entry]) => {
+      onScreen = entry.isIntersecting
+      cancelAnimationFrame(frame)
+      if (onScreen) draw()
+    })
+    observer.observe(canvas)
     window.addEventListener('resize', resize)
     return () => {
       cancelAnimationFrame(frame)
+      observer.disconnect()
       window.removeEventListener('resize', resize)
     }
   }, [])

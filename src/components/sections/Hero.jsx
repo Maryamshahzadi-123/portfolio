@@ -5,7 +5,7 @@ import { useDecode, useTyping } from '../../hooks/motion.js'
 import ContactLinks from '../ui/ContactLinks.jsx'
 
 export default function Hero() {
-  const name = useDecode(profile.name, 1400)
+  const name = useDecode(profile.name, 100)
   const typed = useTyping(profile.typing)
 
   return (

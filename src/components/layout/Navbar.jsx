@@ -29,7 +29,7 @@ export default function Navbar() {
     <header className="navbar">
       <nav className={open ? 'is-open' : ''}>
         <a className="logo" href="#top">
-          <img className="logo-mark" src="/apple-touch-icon.png" alt="" width="36" height="36" />
+          <img className="logo-mark" src="/avatar.jpg" alt="" width="36" height="36" />
           {profile.name}
         </a>
         <button className="menu-button" aria-label="Menu" aria-expanded={open} aria-controls="menu" onClick={() => setOpen(!open)}>
