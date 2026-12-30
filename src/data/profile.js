@@ -8,7 +8,6 @@ export const profile = {
   location: 'Lahore, Pakistan',
   intro: 'I focus on Artificial Intelligence and backend development with Python and FastAPI.',
   typing: ['RAG applications', 'intelligent agent tools', 'FastAPI backends', 'computer vision'],
-  photo: '/maryam.jpg', // add this file to /public
   // Contact form messages are delivered by FormSubmit to the address in this URL.
   // It must be activated once from that inbox (see README).
   formEndpoint: 'https://formsubmit.co/ajax/maryamdilshad268@gmail.com',

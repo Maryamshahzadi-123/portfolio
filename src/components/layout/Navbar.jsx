@@ -24,13 +24,12 @@ function useActiveSection() {
 export default function Navbar() {
   const [open, setOpen] = useState(false)
   const active = useActiveSection()
-  const initials = profile.name.split(' ').map((word) => word[0]).join('')
 
   return (
     <header className="navbar">
       <nav className={open ? 'is-open' : ''}>
         <a className="logo" href="#top">
-          <span className="logo-mark" aria-hidden="true">{initials}</span>
+          <img className="logo-mark" src="/apple-touch-icon.png" alt="" width="36" height="36" />
           {profile.name}
         </a>
         <button className="menu-button" aria-label="Menu" aria-expanded={open} aria-controls="menu" onClick={() => setOpen(!open)}>

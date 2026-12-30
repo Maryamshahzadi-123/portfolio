@@ -12,7 +12,7 @@ React + Vite.
       data/                content (profile.js) and navigation
       components/layout/   Navbar, Footer
       components/sections/ Hero, Services, Experience, Work, Skills, About (with Education), Contact
-      components/ui/       Section, ContactLinks, ContactForm, NeuralCanvas, RobotArt, RobotHand, Loader, ScrollProgress, TechIcon, Picture
+      components/ui/       Section, ContactLinks, ContactForm, NeuralCanvas, RobotArt, RobotHand, Loader, ScrollProgress, TechIcon
       hooks/               useReveal (scroll animation), motion (typing, decode)
       styles/              global CSS
 
@@ -20,9 +20,7 @@ To change any text, edit `src/data/profile.js`. The downloadable CV is `public/M
 
 ## Images
 
-Add these to `public/`; a drawn robot shows until the photo exists:
-
-- `maryam.jpg`: her photo (portrait orientation)
+- `favicon.png` and `apple-touch-icon.png`: face crops used for the site icon
 - `preesoft-logo.svg`: company logo on the experience cards (a redraw; replace with the official file if you have it)
 
 

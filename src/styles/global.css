@@ -124,9 +124,6 @@ dd { font-weight: 600; }
 
 /* About */
 .about { display: grid; grid-template-columns: 5fr 6fr; gap: 3.5rem; align-items: center; }
-.portrait { width: 100%; max-width: 440px; justify-self: center; }
-.portrait img { display: block; width: 100%; aspect-ratio: 5 / 6; object-fit: cover; border-radius: 12px; filter: grayscale(1); transition: filter 0.5s, transform 0.5s; }
-.portrait:hover img { filter: none; transform: scale(1.03); }
 .about-title { font: 700 clamp(1.7rem, 3.5vw, 2.4rem)/1.2 system-ui, -apple-system, 'Segoe UI', sans-serif; margin-bottom: 2rem; }
 .about-title span { border-bottom: 5px solid #9fb6c0; }
 
@@ -425,3 +422,6 @@ li:hover > .tooltip, li:focus-visible > .tooltip { opacity: 1; transform: transl
 @media (max-width: 1000px) { .navbar ul .nav-cv { margin: 0.25rem 0 0; } }
 
 .contact-form .honeypot { display: none; }
+
+/* Photo icon in the menu */
+img.logo-mark { object-fit: cover; border: 2px solid #c77dff; background: none; }
