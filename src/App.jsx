@@ -1,6 +1,7 @@
 import Navbar from './components/layout/Navbar.jsx'
 import Footer from './components/layout/Footer.jsx'
 import Hero from './components/sections/Hero.jsx'
+import ChatBot from './components/ui/ChatBot.jsx'
 import Loader from './components/ui/Loader.jsx'
 import ScrollProgress from './components/ui/ScrollProgress.jsx'
 import Services from './components/sections/Services.jsx'
@@ -26,6 +27,7 @@ export default function App() {
         <Contact />
       </main>
       <Footer />
+      <ChatBot />
     </>
   )
 }

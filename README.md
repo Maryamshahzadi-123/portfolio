@@ -12,11 +12,16 @@ React + Vite.
       data/                content (profile.js) and navigation
       components/layout/   Navbar, Footer
       components/sections/ Hero, Services, Experience, Work, Skills, About (with Education), Contact
-      components/ui/       Section, ContactLinks, ContactForm, NeuralCanvas, RobotArt, RobotHand, Loader, ScrollProgress, TechIcon
+      components/ui/       Section, ContactLinks, ContactForm, NeuralCanvas, RobotArt, RobotHand, Loader, ScrollProgress, TechIcon, ChatBot
       hooks/               useReveal (scroll animation), motion (typing, decode)
       styles/              global CSS
 
 To change any text, edit `src/data/profile.js`. The downloadable CV is `public/Maryam_Shahzadi_CV.pdf`.
+
+## Chat assistant
+
+The "Ask me" button answers visitors' questions from `src/data/profile.js`; keyword
+rules are in `src/data/assistant.js`. It runs in the browser, with no AI service or API key.
 
 ## Images
 
