@@ -36,12 +36,12 @@ const topics = [
   },
   {
     words: 'cv|resume|résumé',
-    reply: () => ({ text: "Here is Maryam's CV.", links: [{ label: 'Download CV', href: profile.resume, download: true }] }),
+    reply: () => ({ text: "Here is Maryam's resume.", links: [{ label: 'Download resume', href: profile.resume, download: true }] }),
   },
   {
-    words: 'experience|work(ed|ing|s)?( at| for)?|job|company|preesoft|intern(ship)?|career',
+    words: 'experience|work(ed|ing|s)?( at| for)?|job|company|preesoft|intern(ship)?|cmit|data science|career',
     reply: () => ({
-      text: experience.map((job) => `${job.title}, ${job.company} (${job.period})\n${list(job.points)}`).join('\n\n'),
+      text: experience.map((job) => `${job.title}, ${job.company} (${job.period})${job.note ? `\n${job.note}:` : ''}\n${list(job.points)}`).join('\n\n'),
       links: [see('experience', 'See experience')],
     }),
   },
@@ -65,9 +65,9 @@ const topics = [
   },
   {
     words: 'education|degree|study|studied|university|college|lcwu|piaic',
-    reply: () => ({ text: list(education.map((item) => `${item.title}, ${item.school} (${item.period})`)), links: [see('about', 'See education')] }),
+    reply: () => ({ text: list(education.map((item) => `${item.title}, ${item.school} (${item.period})`)), links: [see('education', 'See education')] }),
   },
-  { words: 'certifications?|certificates?|certified', reply: () => ({ text: list(certifications), links: [see('about', 'See certifications')] }) },
+  { words: 'certifications?|certificates?|certified', reply: () => ({ text: list(certifications), links: [see('education', 'See certifications')] }) },
   { words: 'languages?|speaks?|urdu|english', reply: () => ({ text: list(languages.map((item) => `${item.name}: ${item.level}`)) }) },
   { words: 'where|location|located|based|city|country|live[sd]?', reply: () => ({ text: `Maryam is based in ${profile.location}.` }) },
   { words: 'about|who|maryam|yourself|introduce|background', reply: () => ({ text: `In her words:\n\n${about.join('\n\n')}`, links: [see('about', 'Read more')] }) },

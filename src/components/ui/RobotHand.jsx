@@ -22,7 +22,7 @@ function Joint({ x, y, r }) {
   return (
     <g>
       <circle cx={x} cy={y} r={r} fill="#15171d" stroke="#8b93a3" strokeWidth="2" />
-      <circle cx={x} cy={y} r={r * 0.4} fill="#c77dff" className="art-core" />
+      <circle cx={x} cy={y} r={r * 0.4} style={{ fill: 'var(--accent)' }} className="art-core" />
     </g>
   )
 }
@@ -44,8 +44,8 @@ export default function RobotHand() {
         </linearGradient>
         <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
           <stop offset="0" stopColor="#fff" />
-          <stop offset="0.5" stopColor="#c77dff" />
-          <stop offset="1" stopColor="#ff8a4c" />
+          <stop offset="0.5" style={{ stopColor: 'var(--accent)' }} />
+          <stop offset="1" style={{ stopColor: 'var(--c3)' }} />
         </linearGradient>
       </defs>
 

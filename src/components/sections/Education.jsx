@@ -1,4 +1,5 @@
 import { education, certifications, languages } from '../../data/profile.js'
+import Section from '../ui/Section.jsx'
 
 function CardIcon({ path }) {
   return (
@@ -15,38 +16,39 @@ const GLOBE = 'M12 3a9 9 0 1 0 .01 0M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0
 
 export default function Education() {
   return (
-    <div className="education">
-      <h3 className="cert-heading">Education</h3>
-      <div className="edu-grid">
-        {education.map((item) => (
-          <article key={item.title} className="edu-card">
-            <CardIcon path={CAP} />
-            <span className="edu-period">{item.period}</span>
-            <h3>{item.title}</h3>
-            <p>{item.school}</p>
-          </article>
-        ))}
+    <Section id="education" title="Education">
+      <div className="education">
+        <div className="edu-grid">
+          {education.map((item) => (
+            <article key={item.title} className="edu-card">
+              <CardIcon path={CAP} />
+              <span className="edu-period">{item.period}</span>
+              <h3>{item.title}</h3>
+              <p>{item.school}</p>
+            </article>
+          ))}
+        </div>
+
+        <h3 className="cert-heading">Certifications</h3>
+        <ul className="cert-grid">
+          {certifications.map((name) => (
+            <li key={name} className="cert-card">
+              <CardIcon path={AWARD} />
+              <span>{name}</span>
+            </li>
+          ))}
+        </ul>
+
+        <h3 className="cert-heading">Languages</h3>
+        <ul className="cert-grid">
+          {languages.map((language) => (
+            <li key={language.name} className="cert-card">
+              <CardIcon path={GLOBE} />
+              <span>{language.name} <small>{language.level}</small></span>
+            </li>
+          ))}
+        </ul>
       </div>
-
-      <h3 className="cert-heading">Certifications</h3>
-      <ul className="cert-grid">
-        {certifications.map((name) => (
-          <li key={name} className="cert-card">
-            <CardIcon path={AWARD} />
-            <span>{name}</span>
-          </li>
-        ))}
-      </ul>
-
-      <h3 className="cert-heading">Languages</h3>
-      <ul className="cert-grid">
-        {languages.map((language) => (
-          <li key={language.name} className="cert-card">
-            <CardIcon path={GLOBE} />
-            <span>{language.name} <small>{language.level}</small></span>
-          </li>
-        ))}
-      </ul>
-    </div>
+    </Section>
   )
 }

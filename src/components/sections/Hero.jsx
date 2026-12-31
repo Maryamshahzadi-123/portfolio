@@ -25,7 +25,7 @@ export default function Hero() {
             <p className="focus" aria-label={profile.focus}>
               I work on <span className="typed">{typed}</span><span className="caret" />
             </p>
-            <ContactLinks download={false} />
+            <ContactLinks />
           </div>
           <div className="hero-robot"><RobotHand /></div>
         </div>

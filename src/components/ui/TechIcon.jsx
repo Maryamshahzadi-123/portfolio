@@ -2,10 +2,13 @@ import {
   siAirtable, siAnaconda, siClaude, siCplusplus, siCss, siDocker, siFastapi, siGit,
   siGooglecolab, siGooglegemini, siHtml5, siJinja, siLangchain, siMongodb, siN8n,
   siNumpy, siOpencv, siPostgresql, siPycharm, siPytest, siPython, siSqlite,
-  siStreamlit, siUltralytics,
+  siStreamlit, siUltralytics, siPandas, siScikitlearn, siJupyter,
 } from 'simple-icons'
 
 const BRANDS = {
+  Pandas: siPandas,
+  'Scikit-learn': siScikitlearn,
+  Jupyter: siJupyter,
   Python: siPython,
   'C/C++': siCplusplus,
   HTML: siHtml5,
@@ -54,7 +57,7 @@ export default function TechIcon({ name }) {
 
   if (brand) {
     return (
-      <svg className="icon" viewBox="0 0 24 24" aria-hidden="true" fill={isDark(brand.hex) ? '#f4f2f8' : `#${brand.hex}`}>
+      <svg className="icon" viewBox="0 0 24 24" aria-hidden="true" style={{ fill: isDark(brand.hex) ? 'var(--text)' : `#${brand.hex}` }}>
         <path d={brand.path} />
       </svg>
     )

@@ -1,21 +1,30 @@
 import { useEffect, useState } from 'react'
 import { navigation } from '../../data/navigation.js'
 import { profile } from '../../data/profile.js'
+import ThemePicker from '../ui/ThemePicker.jsx'
 
-// The id of the section currently under the upper part of the screen.
+// The id of the section filling most of the screen below the menu.
 function useActiveSection() {
   const [active, setActive] = useState('')
 
   useEffect(() => {
     const update = () => {
-      const line = window.innerHeight * 0.35
+      const line = window.innerHeight * 0.5
       const atEnd = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2
       const passed = navigation.filter((item) => document.getElementById(item.id)?.getBoundingClientRect().top <= line)
       setActive((atEnd ? navigation.at(-1) : passed.at(-1))?.id ?? '')
     }
     update()
     window.addEventListener('scroll', update, { passive: true })
-    return () => window.removeEventListener('scroll', update)
+    window.addEventListener('resize', update)
+    // Sections can move without any scrolling, for example when fonts or images load.
+    const observer = new ResizeObserver(update)
+    observer.observe(document.body)
+    return () => {
+      window.removeEventListener('scroll', update)
+      window.removeEventListener('resize', update)
+      observer.disconnect()
+    }
   }, [])
 
   return active
@@ -46,8 +55,11 @@ export default function Navbar() {
           <li>
             <a className="nav-cv" href={profile.resume} download="Maryam_Shahzadi_CV.pdf" onClick={() => setOpen(false)}>
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M4 20h16" /></svg>
-              Download CV
+              Resume
             </a>
+          </li>
+          <li className="theme">
+            <ThemePicker />
           </li>
           <li>
             <a className="nav-cta" href="#contact" onClick={() => setOpen(false)}>Let’s talk</a>

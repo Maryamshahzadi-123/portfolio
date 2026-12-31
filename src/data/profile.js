@@ -24,7 +24,7 @@ export const about = [
 ]
 
 export const facts = [
-  { label: 'Latest role', value: 'AI/ML Engineer, Preesoft' },
+  { label: 'Latest role', value: 'Associate AI/ML Engineer, Preesoft' },
   { label: 'Location', value: 'Lahore, Pakistan' },
   { label: 'Degree', value: 'BS Computer Science' },
   { label: 'Languages', value: 'Urdu, English' },
@@ -39,14 +39,28 @@ export const services = [
 
 export const experience = [
   {
-    title: 'AI/ML Engineer',
+    title: 'Data Science Intern (CMIT Program)',
     company: 'Preesoft',
-    period: 'May 2026 – Oct 2026',
+    period: 'January 2027 – Current',
+    note: 'Selected for this position. Planned focus areas',
     logo: '/preesoft-logo.svg',
-    tools: ['OpenAI', 'Gemini', 'Groq', 'n8n'],
+    tools: ['Python', 'SQL', 'Pandas', 'NumPy', 'Scikit-learn', 'Matplotlib', 'Jupyter'],
+    points: [
+      'Data collection, cleaning and exploratory analysis with Python, Pandas and SQL',
+      'Building and evaluating machine learning models with Scikit-learn',
+      'Presenting findings through clear charts and reports',
+    ],
+  },
+  {
+    title: 'Associate AI/ML Engineer',
+    company: 'Preesoft',
+    period: 'May 2026 – Current',
+    logo: '/preesoft-logo.svg',
+    tools: ['Python', 'FastAPI', 'OpenAI', 'Gemini', 'Groq', 'n8n'],
     points: [
       "Developed Artificial Intelligence assistant features for Talent Tree, Preesoft's HR and workforce management platform",
       'Integrated LLM APIs (OpenAI, Gemini, Groq) and n8n workflows for real-time Artificial Intelligence solutions',
+      'Implemented agent tools connecting the LLM chat assistant to HR APIs, such as role and permission management, and tested them on the staging backend',
     ],
   },
   {
@@ -54,10 +68,11 @@ export const experience = [
     company: 'Preesoft',
     period: 'Feb 2026 – Apr 2026',
     logo: '/preesoft-logo.svg',
-    tools: ['Python', 'FastAPI', 'MongoDB', 'LangChain'],
+    tools: ['Python', 'FastAPI', 'MongoDB', 'LangChain', 'Embeddings'],
     points: [
       'Developed async Python/FastAPI backend services with MongoDB using clean, layered architecture',
       'Built RAG chatbot applications using LangChain, embeddings and vector databases',
+      'Applied document embeddings and vector search so chatbot answers draw on relevant content',
     ],
   },
 ]

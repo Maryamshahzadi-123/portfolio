@@ -14,6 +14,10 @@
     <meta name="twitter:card" content="summary" />
     <link rel="icon" type="image/png" sizes="96x96" href="/favicon.png" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <script>
+      // apply the saved theme before the page is drawn
+      try { document.documentElement.dataset.theme = localStorage.getItem('theme') || 'aurora' } catch {}
+    </script>
     <title>Maryam Shahzadi | Software Engineer, Artificial Intelligence &amp; Backend</title>
   </head>
   <body>

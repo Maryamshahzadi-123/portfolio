@@ -19,9 +19,9 @@ export default function Footer() {
         <svg className="signature" viewBox={viewBox} role="img" aria-label={profile.name}>
           <defs>
             <linearGradient id="signature-glow" x1="0" y1="0" x2="1" y2="0">
-              <stop offset="0" stopColor="#a855f7" />
-              <stop offset="0.5" stopColor="#ec4899" />
-              <stop offset="1" stopColor="#ff7a45" />
+              <stop offset="0" style={{ stopColor: 'var(--c1)' }} />
+              <stop offset="0.5" style={{ stopColor: 'var(--c2)' }} />
+              <stop offset="1" style={{ stopColor: 'var(--c3)' }} />
             </linearGradient>
           </defs>
           <text ref={text} x="500" y="145">{profile.name}</text>

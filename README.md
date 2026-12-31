@@ -12,7 +12,7 @@ React + Vite.
       data/                content (profile.js) and navigation
       components/layout/   Navbar, Footer
       components/sections/ Hero, Services, Experience, Work, Skills, About (with Education), Contact
-      components/ui/       Section, ContactLinks, ContactForm, NeuralCanvas, RobotArt, RobotHand, Loader, BotIcon, ScrollProgress, TechIcon, ChatBot
+      components/ui/       Section, ContactLinks, ContactCards, ContactForm, NeuralCanvas, RobotArt, RobotHand, Loader, BotIcon, ThemePicker, ScrollProgress, TechIcon, ChatBot
       hooks/               useReveal (scroll animation), motion (typing, decode)
       styles/              global CSS
 
